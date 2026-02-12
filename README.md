@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+<img width="1920" height="1098" alt="Image" src="https://github.com/user-attachments/assets/40fdbd8f-55b5-4128-b207-ebf8b2d626b3" />
+
 <!--
 **vayamiolgavog/vayamiolgavog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
